@@ -80,6 +80,9 @@ public class UnimailClient {
         if (req.from != null && !req.from.trim().isEmpty()) {
             body.field("from", req.from.trim());
         }
+        if (req.nickname != null && !req.nickname.trim().isEmpty()) {
+            body.field("nickname", req.nickname.trim());
+        }
         if (req.cc != null && !req.cc.trim().isEmpty()) {
             body.field("cc", req.cc.trim());
         }

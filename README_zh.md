@@ -1,7 +1,5 @@
 # unimail-java-sdk
 
-> 当前sdk的版本是v2, 如果你需要用以前的v1版本, 请切换v1分支
-
 unimail 的 java 语言 sdk, 快速集成到你的项目
 
 [english docs](README.md)
@@ -30,7 +28,7 @@ pom.xml
 <dependency>
     <groupId>top.allcloud</groupId>
     <artifactId>unimail-java-sdk</artifactId>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
@@ -49,7 +47,8 @@ public static void main(String[] args) {
     UnimailReq req = new UnimailReq();
     req.receivers.add("email");
     req.route = "route";
-    req.route.from = "nickname";
+    req.from = "sender@email";
+    req.nickname = "nickname";
     req.subject = "java test";
     req.txtContent = "this is a java client test email.";
     req.appendFile("att1.txt", "./attachment.txt");

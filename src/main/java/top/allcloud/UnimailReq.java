@@ -13,9 +13,14 @@ public class UnimailReq {
 
 
     /**
-     * 昵称: 可选
+     * 发件邮箱: 可选
      */
     public String from;
+
+    /**
+     * 昵称: 可选
+     */
+    public String nickname;
     /**
      * 收件邮箱: 必填
      */
@@ -56,6 +61,14 @@ public class UnimailReq {
 
     public void setFrom(String from) {
         this.from = from;
+    }
+
+    public String getNickname() {
+        return nickname;
+    }
+
+    public void setNickname(String nickname) {
+        this.nickname = nickname;
     }
 
     public List<String> getReceivers() {
