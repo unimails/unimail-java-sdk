@@ -3,7 +3,9 @@ package top.allcloud;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class UnimailReq {
     /**
@@ -46,6 +48,7 @@ public class UnimailReq {
      * 附件
      */
     public List<EmailAttachment> attachments = new ArrayList<>();
+    public Map<String, String> meta = new HashMap<>();
 
     public String getRoute() {
         return route;

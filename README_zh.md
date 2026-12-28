@@ -28,7 +28,7 @@ pom.xml
 <dependency>
     <groupId>top.allcloud</groupId>
     <artifactId>unimail-java-sdk</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 
@@ -52,6 +52,7 @@ public static void main(String[] args) {
     req.subject = "java test";
     req.txtContent = "this is a java client test email.";
     req.appendFile("att1.txt", "./attachment.txt");
+    // req.meta : meta msg
     UniResponse uniResponse = client.sendEmail(req);
     System.out.println(uniResponse);
 

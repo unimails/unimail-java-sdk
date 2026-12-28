@@ -95,6 +95,14 @@ public class UnimailClient {
         if (req.htmlContent != null && !req.htmlContent.trim().isEmpty()) {
             body.field("htmlContent", req.htmlContent.trim());
         }
+        if (!req.meta.isEmpty()) {
+            for (String key : req.meta.keySet()) {
+                String value = req.meta.get(key);
+                if (value != null && !value.trim().isEmpty()) {
+                    body.field(String.format("meta[%s]", key), value.trim());
+                }
+            }
+        }
 
         List<InputStream> streamsToClose = new ArrayList<>();
         for (int i = 0; i < req.attachments.size(); i++) {
